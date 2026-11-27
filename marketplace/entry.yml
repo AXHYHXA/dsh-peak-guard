@@ -1,0 +1,7 @@
+url: https://github.com/AXHYHXA/dsh-peak-guard
+name: AXHYHXA/dsh-peak-guard
+category: usage
+icon: https://raw.githubusercontent.com/AXHYHXA/dsh-peak-guard/main/assets/icon.png
+description:
+  en: Schedules every DSH session around token price peaks, wraps up and saves checkpoints 15 minutes before a peak, hard-blocks tool calls during peak hours, and resumes unfinished sessions when off-peak returns.
+  zh: 按 token 峰谷时段调度工作区所有会话：峰前 15 分钟收束并保存检查点，峰时硬拦截工具调用，谷时自动唤醒未完成的会话继续做。

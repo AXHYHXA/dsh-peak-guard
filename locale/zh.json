@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "峰谷调度守护",
+    "description": "在 token 峰时前 15 分钟收束工作并保存检查点，峰时硬拦截工具调用，谷时自动唤醒未完成的会话继续（北京时间，按 Asia/Shanghai 换算）。",
+    "detail": "docs/DETAIL.md"
+  }
+}

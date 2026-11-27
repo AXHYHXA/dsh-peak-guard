@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Peak-hour guard",
+    "description": "Wraps work up 15 minutes before token peak hours, saves a checkpoint, blocks tools during peak hours and resumes unfinished sessions when off-peak hours return (Beijing time, forward to Asia/Shanghai).",
+    "detail": "docs/DETAIL.md"
+  }
+}

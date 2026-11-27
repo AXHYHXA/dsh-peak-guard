@@ -1,0 +1,45 @@
+{
+  "name": "dsh-token-peak-guard",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "峰时收束、峰时硬拦截、谷时自动续做的 token 峰谷调度守护。",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "peak-hour",
+    "scheduling",
+    "cost"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AXHYHXA/dsh-peak-guard.git"
+  },
+  "homepage": "https://github.com/AXHYHXA/dsh-peak-guard#readme",
+  "bugs": {
+    "url": "https://github.com/AXHYHXA/dsh-peak-guard/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

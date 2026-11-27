@@ -1,0 +1,4 @@
+- insert:
+    - id: peak-guard
+      name: dsh-token-peak-guard
+      config: {}
